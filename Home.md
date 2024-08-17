@@ -1,7 +1,13 @@
 # Questions
 
+Data importer:
+* What is the expected maximum number of accommodations in a file?
+* What is the expected maximum number of reviews in a file?
+
+Data service:
 * List all of accommodations - What fields should each element of the returned list contain? E.g. only "id" and "name"?
 * Get single accommodation - What fields should the returned object contain? E.g. only "id" and "name"?
+
 
 # Commands
 

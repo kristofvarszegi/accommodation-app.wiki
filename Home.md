@@ -8,3 +8,5 @@
 ``docker run --name accommodation-app-postgres -e POSTGRES_PASSWORD=12345678 -d  -p 5432:5432 postgres``
 
 ``docker exec -it accommodation-app-postgres psql -U postgres``
+
+`` alembic revision --autogenerate -m "..."``

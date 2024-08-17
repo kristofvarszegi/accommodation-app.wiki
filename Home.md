@@ -10,3 +10,5 @@
 ``docker exec -it accommodation-app-postgres psql -h localhost -d accommodation_app -U dev -p 5432``
 
 ``alembic revision --autogenerate -m "..."``
+
+``export PYTHONPATH=$PWD``

@@ -9,4 +9,4 @@
 
 ``docker exec -it accommodation-app-postgres psql -U postgres``
 
-`` alembic revision --autogenerate -m "..."``
+``alembic revision --autogenerate -m "..."``

@@ -11,6 +11,9 @@ Data service:
 Score service:
 * Which date counts? "createdAt", "updatedAt", or "travelDate"?
 
+Misc:
+* "userName", "userIpAddress" are not redacted
+
 # Commands
 
 ``docker run --name accommodation-app-postgres -e POSTGRES_PASSWORD=12345678 -d  -p 5432:5432 postgres``

@@ -1,15 +1,11 @@
 # Questions
 
-* What is the expected maximum number of accommodations in a file? Can I assume the same magnitude as in the files you provided?
-* What is the expected maximum number of reviews in a file? Can I assume the same magnitude as in the files you provided?
-* List all of accommodations - What fields should each element of the returned list contain? E.g. only "id" and "name"?
-* Get single accommodation - What fields should the returned object contain? E.g. only "id" and "name"?
-* Which date counts? "createdAt", "updatedAt", or "travelDate"?
-* Do I need to store every field of the accommodation/review objects? Or is it enough if I store only the fields that are needed for the services' features?
+* List all of accommodations - What fields should each element of the returned list contain? Every field that is in the JSON file, or just a subset (e.g. only "id" and "name")?
+* Get single accommodation - What fields should the returned object contain? Every field that is in the JSON file, or just a subset (e.g. only "id" and "name")?
+* Do I need to import and store every field of the accommodation/review objects? Or is it enough if I import and store only the fields that are needed for the services' features?
+* From the reviews' fields, which date-related field should I consider when calculating the scores? "createdAt", "updatedAt", or "travelDate"?
 
-* "userName", "userIpAddress" are not redacted
-
-# Commands
+# Miscellaneous commands
 
 ``docker run --name accommodation-app-postgres -e POSTGRES_PASSWORD=12345678 -d  -p 5432:5432 postgres``
 

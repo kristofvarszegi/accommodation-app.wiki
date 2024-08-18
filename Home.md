@@ -1,17 +1,12 @@
 # Questions
 
-Data importer:
-* What is the expected maximum number of accommodations in a file?
-* What is the expected maximum number of reviews in a file?
-
-Data service:
+* What is the expected maximum number of accommodations in a file? Can I assume the same magnitude as in the files you provided?
+* What is the expected maximum number of reviews in a file? Can I assume the same magnitude as in the files you provided?
 * List all of accommodations - What fields should each element of the returned list contain? E.g. only "id" and "name"?
 * Get single accommodation - What fields should the returned object contain? E.g. only "id" and "name"?
-
-Scoring service:
 * Which date counts? "createdAt", "updatedAt", or "travelDate"?
+* Do I need to store every field of the accommodation/review objects, or are the fields that are needed for the API endpoints enough?
 
-Misc:
 * "userName", "userIpAddress" are not redacted
 
 # Commands

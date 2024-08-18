@@ -9,7 +9,7 @@ Data service:
 * Get single accommodation - What fields should the returned object contain? E.g. only "id" and "name"?
 
 Score service:
-* Which date counts? "createdAt" or "updatedAt"?
+* Which date counts? "createdAt", "updatedAt", or "travelDate"?
 
 # Commands
 

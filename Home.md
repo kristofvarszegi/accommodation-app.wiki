@@ -1,7 +1,7 @@
 # Questions
 
 Yet to ask:
-* Get a single review for an accommodation
+* Get a single review for an accommodation - Based on what property of the review? Or just get the first one I find in the DB?
 
 Asked:
 * List all of accommodations - What fields should each element of the returned list contain? Every field that is in the JSON file, or just a subset (e.g. only "id" and "name")?

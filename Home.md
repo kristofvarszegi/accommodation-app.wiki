@@ -5,7 +5,7 @@
 * List all of accommodations - What fields should each element of the returned list contain? E.g. only "id" and "name"?
 * Get single accommodation - What fields should the returned object contain? E.g. only "id" and "name"?
 * Which date counts? "createdAt", "updatedAt", or "travelDate"?
-* Do I need to store every field of the accommodation/review objects, or are the fields that are needed for the API endpoints enough?
+* Do I need to store every field of the accommodation/review objects? Or is it enough if I store only the fields that are needed for the services' features?
 
 * "userName", "userIpAddress" are not redacted
 

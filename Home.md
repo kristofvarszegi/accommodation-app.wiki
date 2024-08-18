@@ -15,6 +15,15 @@
 
 ``export PYTHONPATH=$PWD``
 
+## .env file
+
+```
+DB_USERNAME=<DB username>
+DB_PASSWORD=<DB password>
+DB_HOST=localhost
+DB_NAME=accommodation_app
+```
+
 ## VS Code configuration
 
 launch.json:
